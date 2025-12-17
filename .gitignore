@@ -1,5 +1,13 @@
+# Compiled binaries
+server
+*.out
+
+# Data files
 *.dat
-*.bin
-erp
-a.out
-.DS_Store
+
+# Runtime folders
+erp/
+
+# OS junk
+*~
+
