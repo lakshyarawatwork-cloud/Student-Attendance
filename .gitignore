@@ -1,0 +1,5 @@
+*.dat
+*.bin
+erp
+a.out
+.DS_Store
